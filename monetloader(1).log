@@ -1,0 +1,59 @@
+[16:50:31.882925] (system) 
+
+
+	* MonetLoader initialized! Version: 3.8.0-os
+	* Official Telegram: t.me/MonetLoader
+
+
+[16:50:32.032646] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/FpsCounter.lua'...
+[16:50:32.249705] (system) FPS Counter: Loaded successfully.
+[16:50:32.249945] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/FreeCam.lua'...
+[16:50:32.402239] (system) FreeCam v2.g11: Loaded successfully.
+[16:50:32.402414] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/regulasi.lua'...
+[16:50:32.508197] (system) Korlantas Regulation: Loaded successfully.
+[16:50:32.508342] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/OOShadeFx_fx.luac'...
+[16:50:32.514935] (system) OOShadeFx /fx: Loaded successfully.
+[16:50:32.515123] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/WeatherChanger braboxINC.luac'...
+[16:50:32.554737] (system) Weather Changer: Loaded successfully.
+[16:50:32.554950] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/disableradartouch.lua'...
+[16:50:32.563809] (system) disableradartouch.lua: Loaded successfully.
+[16:50:32.564004] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/pasal andro.lua'...
+[16:50:32.621680] (system) pasal andro.lua: Loaded successfully.
+[16:50:32.777511] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/commandListV2byEpang.luac'...
+[16:50:32.888799] (system) commandListV2byEpang.luac: Loaded successfully.
+[16:50:33.154522] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/fap.lua'...
+[16:50:33.206302] (system) FA Police Menu Mobile: Loaded successfully..
+[16:50:33.298919] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/BloodFX By Somehad.luac'...
+[16:50:33.472659] (system) BloodFX: Loaded successfully.
+[16:50:33.472990] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/LogoHUD.lua'...
+[16:50:33.652894] (error) Multiple Logo HUD: ...roid/media/com.nezukosamp.game/monetloader/lib/imgui.lua:6: module 'MoonImGui' not found:
+	no field package.preload['MoonImGui']
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/lib/MoonImGui.lua'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/lib/MoonImGui/init.lua'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/MoonImGui.lua'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/MoonImGui/init.lua'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/lib/MoonImGui.luac'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/lib/MoonImGui/init.luac'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/MoonImGui.luac'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/MoonImGui/init.luac'
+	no file '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/lib/MoonImGui.so'
+stack traceback:
+	[C]: in function 'require'
+	...roid/media/com.nezukosamp.game/monetloader/lib/imgui.lua:6: in main chunk
+	[C]: in function 'require'
+	[string "script_name("Multiple Logo HUD")..."]:6: in main chunk
+[16:50:33.652952] (error) Multiple Logo HUD: Script died due to an error.
+[16:50:33.761848] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/DateTimeZoneHud.lua'...
+[16:50:33.848852] (system) DateTimeZone Hud: Loaded successfully.
+[16:50:33.849055] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/FakeIcon.luac'...
+[16:50:33.973172] (system) FakeIcon.luac: Loaded successfully.
+[16:50:33.973310] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/HitIcon3D.luac'...
+[16:50:34.159938] (system) HitIcon3D.luac: Loaded successfully.
+[16:50:34.160162] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/BlueForceTracker.lua'...
+[16:50:34.245736] (system) Blue Force Tracker: Loaded successfully.
+[16:50:34.245887] (system) Loading script: '/storage/emulated/0/Android/media/com.nezukosamp.game/monetloader/X1VoiceChanger.luac'...
+[16:50:35.390005] (system) X1VoiceChanger.luac: Loaded successfully.
+[16:50:35.393388] (script) BloodFX: loaded
+[16:50:35.400765] (script) Weather Changer: carregado
+[16:50:35.401260] (script) OOShadeFx /fx: [OOShadeFx] MonetLoader script started; jembatan native telah dimuat
+[16:50:37.116384] (script) OOShadeFx /fx: [OOShadeFx] MonetLoader /fx command terdaftar
